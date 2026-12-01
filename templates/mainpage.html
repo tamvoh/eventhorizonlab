@@ -20,6 +20,10 @@
         #image3 {
             display: none;
         }
+
+        #image4 {
+            display: none;
+        }
     </style>
 </head>
 <body>
@@ -42,6 +46,9 @@
                 <img id="image3" src=
                         "{{url_for('static', filename='very_close_up.jpg')}}" />
 
+                <img id="image4" src=
+                        "{{url_for('static', filename='no_lensing_comparison.jpg')}}" />
+
                 <a class="save" id="save" href="{{ url_for('download')}}">SAVE THIS IMAGE</a>
             </div>
 
@@ -59,6 +66,9 @@
                 <button type="button" onclick="show('image3')">
                     CLOSE
                 </button>
+                <button type="button" onclick="show('image4')">
+                    NO LENSING
+                </button>
             </div>
         </div>
 
@@ -71,6 +81,8 @@
                 document.getElementById('image2')
                     .style.display = "none";
                 document.getElementById('image3')
+                    .style.display = "none";
+                document.getElementById('image4')
                     .style.display = "none";
 
                 document.getElementById(imageId)

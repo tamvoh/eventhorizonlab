@@ -27,5 +27,10 @@ def download_image3():
     path = 'static/very_close_up.jpg'
     return send_file(path, as_attachment=True)
 
+@app.route('/download/image4')
+def download_image4():
+    path = 'static/no_lensing_comparison.jpg'
+    return send_file(path, as_attachment=True)
+
 if __name__ == '__main__':
     app.run(debug=True)
